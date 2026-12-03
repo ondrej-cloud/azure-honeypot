@@ -1,1 +1,0 @@
-{"v":1,"id":"928e575aa5e2daab","session":"fd607cf25780","ip":"197.243.14.52","protocol":"ssh","start":"2026-12-01T11:35:41Z","duration":5.3,"campaign":"outlaw-mdrfckr","truncated":false,"frames":[[0.0,"$ cat /proc/sys/kernel/osrelease\r\ncat: /proc/sys/kernel/osrelease: No such file or directory\n"]]}
