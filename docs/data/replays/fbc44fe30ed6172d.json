@@ -1,1 +1,0 @@
-{"v":1,"id":"fbc44fe30ed6172d","session":"4060024899d6","ip":"78.17.187.4","protocol":"ssh","start":"2026-12-03T02:28:08Z","duration":300.2,"campaign":"c-ac1eac40","truncated":false,"frames":[[0.0,"$ mkdir -p /var/.c/.s 2>/dev/null; cat > /var/.c/.s/.u\r\n"],[0.198,"bash: line 1: /var/.c/.s/.u: No such file or directory\n"]]}
