@@ -1,0 +1,1 @@
+{"v":1,"id":"09a3e612f8cad156","session":"5fac2e978292","ip":"111.74.177.147","protocol":"ssh","start":"2026-11-20T23:21:21Z","duration":36.5,"campaign":"outlaw-mdrfckr","truncated":false,"frames":[[0.0,"$ df -h | head -n 2 | awk 'FNR == 2 {print $2;}'\r\n"],[0.012,"bash: line 1: /usr/bin/df: cannot execute binary file: Exec format error\n"]]}
