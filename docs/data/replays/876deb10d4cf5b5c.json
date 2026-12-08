@@ -1,1 +1,0 @@
-{"v":1,"id":"876deb10d4cf5b5c","session":"d7563615f9c2","ip":"193.47.62.153","protocol":"ssh","start":"2026-11-15T01:54:42Z","duration":0.3,"campaign":"c-90e67836","truncated":false,"frames":[[0.0,"$ /bin/./uname -s -v -n -r -m\r\n"],[0.008,"Linux srv-db01 6.1.0-21-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.90-1 (2024-05-03) x86_64\n"]]}
