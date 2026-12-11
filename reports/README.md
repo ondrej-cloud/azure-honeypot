@@ -4,7 +4,7 @@ Written automatically by the pipeline from the honeypot's daily summaries. [Live
 
 | Week | Dates | Connections | Unique IPs | Login attempts | Commands | New samples | Top campaign |
 |---|---|---:|---:|---:|---:|---:|---|
-| [2026-W50](2026-W50.md) _(in progress)_ | Dec 7 – Dec 13, 2026 | 79,775 | 1,355 | 65,974 | 92,739 | 7 | `Cluster: cd /proc/; cat self/cmdline` |
+| [2026-W50](2026-W50.md) _(in progress)_ | Dec 7 – Dec 13, 2026 | 96,935 | 1,467 | 78,365 | 106,988 | 8 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W49](2026-W49.md) | Nov 30 – Dec 6, 2026 | 88,858 | 1,739 | 85,714 | 186,597 | 17 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W48](2026-W48.md) | Nov 23 – Nov 29, 2026 | 47,978 | 2,201 | 44,624 | 119,469 | 26 | `Cluster: uname -s -v -n -r -m` |
 | [2026-W47](2026-W47.md) | Nov 16 – Nov 22, 2026 | 57,052 | 1,796 | 54,133 | 101,188 | 22 | `Cluster: uname -s -v -n -r -m` |
@@ -21,8 +21,8 @@ Written automatically by the pipeline from the honeypot's daily summaries. [Live
 | Longest session | 17 min 56 s (telnet) · Dec 3 | [47.25.189.231](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=47.25.189.231) · [Replay](https://ondrej-cloud.github.io/azure-honeypot/#all&replay=06ceb9dae9225871) |
 | Most commands in one session | 8,907 · Nov 9 | [134.209.108.59](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=134.209.108.59) · [Replay](https://ondrej-cloud.github.io/azure-honeypot/#all&replay=b20139835bb40b1a) |
 | Longest password | `B9ujcb3uFD3s7cHbtzlFUDXUkRZNF91mq58MGQzO1hS9enWybVKfaCanrYl…` (341 characters) | [2.57.122.207](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=2.57.122.207) |
-| Most login attempts from one IP | 120,425 | [103.153.68.126](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=103.153.68.126) |
-| Most persistent IP | active on 57 days | [77.239.124.130](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=77.239.124.130) |
-| Most active campaign | `Cluster: uname -s -v -n -r -m` · 188,814 sessions | [Dashboard](https://ondrej-cloud.github.io/azure-honeypot/#all&campaign=c-55521c2b) |
+| Most login attempts from one IP | 129,842 | [103.153.68.126](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=103.153.68.126) |
+| Most persistent IP | active on 58 days | [77.239.124.130](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=77.239.124.130) |
+| Most active campaign | `Cluster: uname -s -v -n -r -m` · 191,290 sessions | [Dashboard](https://ondrej-cloud.github.io/azure-honeypot/#all&campaign=c-55521c2b) |
 
-<sub>Data through Dec 10, 2026.</sub>
+<sub>Data through Dec 11, 2026.</sub>
