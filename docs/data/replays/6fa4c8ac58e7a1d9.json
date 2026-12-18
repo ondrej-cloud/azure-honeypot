@@ -1,0 +1,1 @@
+{"v":1,"id":"6fa4c8ac58e7a1d9","session":"3fc84fb6384e","ip":"36.212.212.198","protocol":"ssh","start":"2026-12-14T18:16:04Z","duration":6.9,"campaign":"c-01048dde","truncated":false,"frames":[[0.0,"$ uname -s -m\r\n"],[0.005,"Linux x86_64\n"]]}

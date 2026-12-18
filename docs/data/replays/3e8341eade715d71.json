@@ -1,0 +1,1 @@
+{"v":1,"id":"3e8341eade715d71","session":"9620ac3f8ea1","ip":"175.212.245.22","protocol":"ssh","start":"2026-12-16T03:01:53Z","duration":28.5,"campaign":"c-4e6c8b4f","truncated":false,"frames":[[0.0,"$ echo Hi | cat -n\r\n"],[0.008,"     1  Hi\n"]]}
