@@ -4,7 +4,7 @@ Written automatically by the pipeline from the honeypot's daily summaries. [Live
 
 | Week | Dates | Connections | Unique IPs | Login attempts | Commands | New samples | Top campaign |
 |---|---|---:|---:|---:|---:|---:|---|
-| [2026-W52](2026-W52.md) _(in progress)_ | Dec 21 – Dec 27, 2026 | 6,365 | 69 | 4,302 | 5,281 | 0 | `Cluster: cd /proc/; cat self/cmdline` |
+| [2026-W52](2026-W52.md) _(in progress)_ | Dec 21 – Dec 27, 2026 | 18,602 | 157 | 12,709 | 15,976 | 1 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W51](2026-W51.md) | Dec 14 – Dec 20, 2026 | 208,941 | 1,395 | 140,505 | 150,006 | 29 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W50](2026-W50.md) | Dec 7 – Dec 13, 2026 | 152,117 | 1,855 | 115,791 | 152,304 | 22 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W49](2026-W49.md) | Nov 30 – Dec 6, 2026 | 88,858 | 1,739 | 85,714 | 186,597 | 17 | `Cluster: cd /proc/; cat self/cmdline` |
@@ -23,8 +23,8 @@ Written automatically by the pipeline from the honeypot's daily summaries. [Live
 | Longest session | 17 min 56 s (telnet) · Dec 3 | [47.25.189.231](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=47.25.189.231) · [Replay](https://ondrej-cloud.github.io/azure-honeypot/#all&replay=06ceb9dae9225871) |
 | Most commands in one session | 8,907 · Nov 9 | [134.209.108.59](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=134.209.108.59) · [Replay](https://ondrej-cloud.github.io/azure-honeypot/#all&replay=b20139835bb40b1a) |
 | Longest password | `B9ujcb3uFD3s7cHbtzlFUDXUkRZNF91mq58MGQzO1hS9enWybVKfaCanrYl…` (341 characters) | [2.57.122.207](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=2.57.122.207) |
-| Most login attempts from one IP | 265,819 | [103.153.68.126](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=103.153.68.126) |
+| Most login attempts from one IP | 273,355 | [103.153.68.126](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=103.153.68.126) |
 | Most persistent IP | active on 67 days | [2.57.121.112](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=2.57.121.112) |
-| Most active campaign | `Cluster: cd /proc/; cat self/cmdline` · 229,952 sessions | [Dashboard](https://ondrej-cloud.github.io/azure-honeypot/#all&campaign=c-faf5dc4c) |
+| Most active campaign | `Cluster: cd /proc/; cat self/cmdline` · 236,058 sessions | [Dashboard](https://ondrej-cloud.github.io/azure-honeypot/#all&campaign=c-faf5dc4c) |
 
 <sub>Data through Dec 21, 2026.</sub>
