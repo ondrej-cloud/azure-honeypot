@@ -1,0 +1,1 @@
+{"v":1,"id":"ed72517ccb304032","session":"e19b88345f09","ip":"9.160.106.141","protocol":"ssh","start":"2026-12-08T14:19:39Z","duration":0.7,"campaign":"c-0cd73b84","truncated":false,"frames":[[0.0,"$ sudo -n whoami\r\n"],[0.006,"azureuser\n"]]}
