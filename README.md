@@ -17,8 +17,8 @@
 Refreshed automatically every 6 hours by GitHub Actions.
 
 <!-- STATS:START -->
-> **894,949** connections · **14,220** unique IPs · **712,093** login attempts · **1,392,663** commands · **157** countries
-> <sub>Since 2026-10-14 · updated 2026-12-26 05:57:39 UTC · sensor `azure-denmarkeast`</sub>
+> **906,678** connections · **14,255** unique IPs · **719,306** login attempts · **1,400,591** commands · **157** countries
+> <sub>Since 2026-10-14 · updated 2026-12-26 13:14:01 UTC · sensor `azure-denmarkeast`</sub>
 
 <img src="docs/charts/activity.svg" alt="Connections per day, last 30 days" width="100%">
 
@@ -29,24 +29,24 @@ Refreshed automatically every 6 hours by GitHub Actions.
 
 | Most common commands | Runs |
 |---|---:|
-| `cd /proc/; cat self/cmdline` | 302,639 |
-| `uname -s -v -n -r -m` | 206,367 |
+| `cd /proc/; cat self/cmdline` | 307,223 |
+| `uname -s -v -n -r -m` | 207,651 |
 | `echo -e "\x6F\x6B"` | 37,569 |
-| `sh` | 20,060 |
-| `shell` | 20,032 |
-| `system` | 19,972 |
-| `enable` | 19,769 |
+| `sh` | 20,066 |
+| `shell` | 20,038 |
+| `system` | 19,978 |
+| `enable` | 19,775 |
 | `/bin/busybox HISILICON` | 16,778 |
 
 | MITRE ATT&CK technique | Tactic | Sessions |
 |---|---|---:|
-| [T1110.001](https://attack.mitre.org/techniques/T1110/001/) Brute Force: Password Guessing | Credential Access | 711,665 |
-| [T1082](https://attack.mitre.org/techniques/T1082/) System Information Discovery | Discovery | 216,810 |
-| [T1059.004](https://attack.mitre.org/techniques/T1059/004/) Command and Scripting Interpreter: Unix Shell | Execution | 34,919 |
+| [T1110.001](https://attack.mitre.org/techniques/T1110/001/) Brute Force: Password Guessing | Credential Access | 718,877 |
+| [T1082](https://attack.mitre.org/techniques/T1082/) System Information Discovery | Discovery | 218,199 |
+| [T1059.004](https://attack.mitre.org/techniques/T1059/004/) Command and Scripting Interpreter: Unix Shell | Execution | 35,000 |
 | [T1222.002](https://attack.mitre.org/techniques/T1222/002/) File and Directory Permissions Modification | Defense Evasion | 11,703 |
-| [T1070.004](https://attack.mitre.org/techniques/T1070/004/) Indicator Removal: File Deletion | Defense Evasion | 5,533 |
+| [T1070.004](https://attack.mitre.org/techniques/T1070/004/) Indicator Removal: File Deletion | Defense Evasion | 5,534 |
 | [T1098.004](https://attack.mitre.org/techniques/T1098/004/) Account Manipulation: SSH Authorized Keys | Persistence | 3,131 |
-| [T1105](https://attack.mitre.org/techniques/T1105/) Ingress Tool Transfer | Command and Control | 1,702 |
+| [T1105](https://attack.mitre.org/techniques/T1105/) Ingress Tool Transfer | Command and Control | 1,703 |
 | [T1033](https://attack.mitre.org/techniques/T1033/) System Owner/User Discovery | Discovery | 348 |
 <!-- STATS:END -->
 
