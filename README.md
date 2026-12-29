@@ -17,8 +17,8 @@
 Refreshed automatically every 6 hours by GitHub Actions.
 
 <!-- STATS:START -->
-> **983,134** connections · **14,600** unique IPs · **762,177** login attempts · **1,454,595** commands · **157** countries
-> <sub>Since 2026-10-14 · updated 2026-12-29 07:17:01 UTC · sensor `azure-denmarkeast`</sub>
+> **983,588** connections · **14,658** unique IPs · **762,487** login attempts · **1,456,356** commands · **157** countries
+> <sub>Since 2026-10-14 · updated 2026-12-29 20:00:14 UTC · sensor `azure-denmarkeast`</sub>
 
 <img src="docs/charts/activity.svg" alt="Connections per day, last 30 days" width="100%">
 
@@ -40,13 +40,13 @@ Refreshed automatically every 6 hours by GitHub Actions.
 
 | MITRE ATT&CK technique | Tactic | Sessions |
 |---|---|---:|
-| [T1110.001](https://attack.mitre.org/techniques/T1110/001/) Brute Force: Password Guessing | Credential Access | 761,744 |
-| [T1082](https://attack.mitre.org/techniques/T1082/) System Information Discovery | Discovery | 221,077 |
-| [T1059.004](https://attack.mitre.org/techniques/T1059/004/) Command and Scripting Interpreter: Unix Shell | Execution | 35,815 |
-| [T1222.002](https://attack.mitre.org/techniques/T1222/002/) File and Directory Permissions Modification | Defense Evasion | 11,734 |
-| [T1070.004](https://attack.mitre.org/techniques/T1070/004/) Indicator Removal: File Deletion | Defense Evasion | 5,610 |
+| [T1110.001](https://attack.mitre.org/techniques/T1110/001/) Brute Force: Password Guessing | Credential Access | 762,051 |
+| [T1082](https://attack.mitre.org/techniques/T1082/) System Information Discovery | Discovery | 221,094 |
+| [T1059.004](https://attack.mitre.org/techniques/T1059/004/) Command and Scripting Interpreter: Unix Shell | Execution | 35,886 |
+| [T1222.002](https://attack.mitre.org/techniques/T1222/002/) File and Directory Permissions Modification | Defense Evasion | 11,739 |
+| [T1070.004](https://attack.mitre.org/techniques/T1070/004/) Indicator Removal: File Deletion | Defense Evasion | 5,619 |
 | [T1098.004](https://attack.mitre.org/techniques/T1098/004/) Account Manipulation: SSH Authorized Keys | Persistence | 3,138 |
-| [T1105](https://attack.mitre.org/techniques/T1105/) Ingress Tool Transfer | Command and Control | 1,770 |
+| [T1105](https://attack.mitre.org/techniques/T1105/) Ingress Tool Transfer | Command and Control | 1,779 |
 | [T1033](https://attack.mitre.org/techniques/T1033/) System Owner/User Discovery | Discovery | 348 |
 <!-- STATS:END -->
 

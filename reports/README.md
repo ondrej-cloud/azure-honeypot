@@ -4,7 +4,7 @@ Written automatically by the pipeline from the honeypot's daily summaries. [Live
 
 | Week | Dates | Connections | Unique IPs | Login attempts | Commands | New samples | Top campaign |
 |---|---|---:|---:|---:|---:|---:|---|
-| [2026-W53](2026-W53.md) _(in progress)_ | Dec 28, 2026 – Jan 3, 2027 | 30,575 | 292 | 17,800 | 22,966 | 9 | `Cluster: cd /proc/; cat self/cmdline` |
+| [2026-W53](2026-W53.md) _(in progress)_ | Dec 28, 2026 – Jan 3, 2027 | 31,029 | 377 | 18,110 | 24,727 | 10 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W52](2026-W52.md) | Dec 21 – Dec 27, 2026 | 214,779 | 1,355 | 135,919 | 156,581 | 27 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W51](2026-W51.md) | Dec 14 – Dec 20, 2026 | 208,941 | 1,395 | 140,505 | 150,006 | 29 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W50](2026-W50.md) | Dec 7 – Dec 13, 2026 | 152,117 | 1,855 | 115,791 | 152,304 | 22 | `Cluster: cd /proc/; cat self/cmdline` |
