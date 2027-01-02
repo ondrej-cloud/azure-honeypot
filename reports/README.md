@@ -4,7 +4,7 @@ Written automatically by the pipeline from the honeypot's daily summaries. [Live
 
 | Week | Dates | Connections | Unique IPs | Login attempts | Commands | New samples | Top campaign |
 |---|---|---:|---:|---:|---:|---:|---|
-| [2026-W53](2026-W53.md) _(in progress)_ | Dec 28, 2026 – Jan 3, 2027 | 39,445 | 992 | 25,372 | 43,308 | 12 | `Cluster: cd /proc/; cat self/cmdline` |
+| [2026-W53](2026-W53.md) _(in progress)_ | Dec 28, 2026 – Jan 3, 2027 | 41,824 | 1,144 | 27,600 | 47,410 | 12 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W52](2026-W52.md) | Dec 21 – Dec 27, 2026 | 214,779 | 1,355 | 135,919 | 156,581 | 27 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W51](2026-W51.md) | Dec 14 – Dec 20, 2026 | 208,941 | 1,395 | 140,505 | 150,006 | 29 | `Cluster: cd /proc/; cat self/cmdline` |
 | [2026-W50](2026-W50.md) | Dec 7 – Dec 13, 2026 | 152,117 | 1,855 | 115,791 | 152,304 | 22 | `Cluster: cd /proc/; cat self/cmdline` |
@@ -25,7 +25,7 @@ Written automatically by the pipeline from the honeypot's daily summaries. [Live
 | Most commands in one session | 8,907 · Nov 9 | [134.209.108.59](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=134.209.108.59) · [Replay](https://ondrej-cloud.github.io/azure-honeypot/#all&replay=b20139835bb40b1a) |
 | Longest password | `B9ujcb3uFD3s7cHbtzlFUDXUkRZNF91mq58MGQzO1hS9enWybVKfaCanrYl…` (341 characters) | [2.57.122.207](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=2.57.122.207) |
 | Most login attempts from one IP | 399,377 | [103.153.68.126](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=103.153.68.126) |
-| Most persistent IP | active on 78 days | [2.57.121.112](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=2.57.121.112) |
+| Most persistent IP | active on 79 days | [2.57.121.112](https://ondrej-cloud.github.io/azure-honeypot/#all&ip=2.57.121.112) |
 | Most active campaign | `Cluster: cd /proc/; cat self/cmdline` · 338,180 sessions | [Dashboard](https://ondrej-cloud.github.io/azure-honeypot/#all&campaign=c-faf5dc4c) |
 
-<sub>Data through Jan 1, 2027.</sub>
+<sub>Data through Jan 2, 2027.</sub>
